@@ -25,7 +25,7 @@ If you make many small bets, as in [Part 1](/posts/startup-solo-saas-mindset/), 
 
 An audience doesn't expire with the product. People who followed you for one project are still there for the next, even if the two have little in common.
 
-Marc Lou's newsletter shows the scale this can reach. In December 2026, its signup page said "Join 50,321 readers" (self-reported). Every new product he launches can start with those people.
+Marc Lou's newsletter shows the scale this can reach. In December 2026, its signup page listed more than 50,000 readers (self-reported). Every new product he launches can start with those people.
 
 ---
 
@@ -57,13 +57,13 @@ Treat the numbers as a rule of thumb. The useful part is the order. Most of the 
 
 His writing advice fits in a short checklist:
 
-- **Say "I", not "you."** "I cut my signup form to one field" is a report. "You should cut your signup form" is a lecture.
+- **Say "I", not "you."** For example, "I cut my signup form to one field" is a report. "You should cut your signup form" is a lecture.
 - **Keep it short.** He recommends avoiding long posts.
 - **Tell one story.** "Tell a story in each post," he writes. Something happened, and here's the result.
 - **Work on the first line.** He calls the first sentence "the most important." It's the headline lesson from Part 6 again.
 - **Show proof.** "Add visuals to add trust," such as traffic analytics or code screenshots.
 
-Compare "Working hard on my app today!" with "I moved the price above the fold. Here's the signup chart a week later." The second one gives people a reason to care, and to come back for the next update.
+Here are two made-up posts. Compare "Working hard on my app today!" with "I moved the price above the fold. Here's the signup chart a week later." The second one gives people a reason to care, and to come back for the next update.
 
 ---
 
