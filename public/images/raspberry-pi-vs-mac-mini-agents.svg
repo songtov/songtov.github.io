@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <title>US prices in December 2026: Raspberry Pi 4 setup about $206, base Mac mini $779 on sale and $899 at list price</title>
+  <rect width="720" height="300" rx="16" fill="#f8fafc"/>
+  <text x="32" y="44" font-size="20" font-weight="700" fill="#0f172a">What an always-on machine costs</text>
+  <text x="32" y="97" font-size="15" fill="#334155">Raspberry Pi 4 setup</text>
+  <rect x="230" y="72" width="82" height="38" rx="6" fill="#6366f1"/>
+  <text x="324" y="97" font-size="16" font-weight="600" fill="#0f172a">about $206</text>
+  <text x="32" y="155" font-size="15" fill="#334155">Mac mini, sale price</text>
+  <rect x="230" y="130" width="311" height="38" rx="6" fill="#94a3b8"/>
+  <text x="553" y="155" font-size="16" font-weight="600" fill="#0f172a">$779</text>
+  <text x="32" y="213" font-size="15" fill="#334155">Mac mini, list price</text>
+  <rect x="230" y="188" width="359" height="38" rx="6" fill="#94a3b8"/>
+  <text x="601" y="213" font-size="16" font-weight="600" fill="#0f172a">$899</text>
+  <text x="32" y="272" font-size="13" fill="#475569">US prices, December 2026. Pi setup: 8 GB board, power supply, 32 GB SD card.</text>
+</svg>
